@@ -1,0 +1,8 @@
+{
+  "storagePath": "C:\\Users\\ork\\Desktop\\snaprecord\\recordings",
+  "settings": {
+    "framerate": 30,
+    "preset": "veryfast",
+    "crf": 23
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "snaprecord",
+  "version": "0.1.0",
+  "description": "Minimal console-based screen recorder using Bun + ffmpeg",
+  "type": "module",
+  "scripts": {
+    "start": "bun src/index.js"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  },
+  "license": "MIT"
+}
